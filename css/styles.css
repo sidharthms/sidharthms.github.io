@@ -463,6 +463,13 @@ body {
   margin-bottom: 0.15rem;
 }
 
+.entry-years {
+  display: block;
+  color: var(--muted);
+  font-weight: 450;
+  margin-bottom: 0.1rem;
+}
+
 .entry-heading {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
@@ -743,7 +750,18 @@ body {
 
   .entry-tag {
     display: inline;
-    margin-right: 0.5rem;
+    margin-right: 0.45rem;
+  }
+
+  .entry-years {
+    display: inline;
+    margin-right: 0.45rem;
+  }
+
+  .entry-years::after {
+    content: "·";
+    margin-left: 0.45rem;
+    color: var(--border);
   }
 
   .pub-venue-sub {
